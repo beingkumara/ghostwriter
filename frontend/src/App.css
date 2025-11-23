@@ -1,0 +1,37 @@
+/* We will use TailwindCSS for styling, so this file can be minimal */
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Custom prose styles for the output */
+.prose {
+  color: #d1d5db; /* gray-300 */
+}
+
+.prose h1, .prose h2, .prose h3, .prose h4, .prose h5, .prose h6 {
+  color: #f9fafb; /* gray-50 */
+}
+
+.prose a {
+  color: #818cf8; /* indigo-400 */
+}
+
+.prose strong {
+  color: #f9fafb; /* gray-50 */
+}
+
+.prose blockquote {
+  color: #9ca3af; /* gray-400 */
+  border-left-color: #4f46e5; /* indigo-600 */
+}
